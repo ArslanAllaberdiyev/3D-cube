@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>3D Interactive Cube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="floor"></div>
+    <div class="box-card" id="cube">
+      <div class="face front">Front</div>
+      <div class="face back">Back</div>
+      <div class="face right">Right</div>
+      <div class="face left">Left</div>
+      <div class="face top">Top</div>
+      <div class="face bottom">Bottom</div>
+    </div>
+  </div>
+
+  <div class="menu">
+    <button onclick="rotateTo('front')">Front</button>
+    <button onclick="rotateTo('back')">Back</button>
+    <button onclick="rotateTo('left')">Left</button>
+    <button onclick="rotateTo('right')">Right</button>
+    <button onclick="rotateTo('top')">Top</button>
+    <button onclick="rotateTo('bottom')">Bottom</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
